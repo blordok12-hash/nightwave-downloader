@@ -1,0 +1,19 @@
+Nightwave 1.0.0
+===============
+
+Everything Nightwave needs is included in this installer:
+
+  - Nightwave desktop application
+  - ffmpeg and ffprobe (video and audio conversion)
+  - Deno JavaScript runtime (used by yt-dlp for YouTube)
+  - README and third-party notices
+
+Nightwave downloads video and audio with yt-dlp. Spotify links are used for
+metadata only; the matching audio is downloaded from YouTube and tagged as MP3.
+
+An internet connection is required for downloads.
+
+Settings and history are stored in:
+  %APPDATA%\Nightwave
+
+Windows 10 or later (64-bit) is required.

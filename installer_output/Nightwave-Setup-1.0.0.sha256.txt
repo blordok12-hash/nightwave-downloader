@@ -1,0 +1,1 @@
+SHA256 eef821700f7b564ca6f1e3a5fc5e750c18dad45771adad6d7cda08d02de808c6  Nightwave-Setup-1.0.0.exe

@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Installer binaries (published as GitHub Release assets)
+installer_output/*.exe
+installer_output/*.msi
+installer_output/*.zip
+
+# Local settings / portable mode
+settings/
+portable.txt
+
+# OS / editors
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

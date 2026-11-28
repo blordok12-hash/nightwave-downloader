@@ -1,0 +1,50 @@
+Nightwave — third-party notices
+================================
+
+Nightwave bundles the following third-party software. Their licenses remain in
+effect; this file is a notice, not a replacement for the license texts.
+
+Python 3.15
+  License: Python Software Foundation License
+  https://www.python.org/
+
+yt-dlp
+  License: The Unlicense
+  https://github.com/yt-dlp/yt-dlp
+
+CustomTkinter
+  License: MIT
+  https://github.com/TomSchimansky/CustomTkinter
+
+Pillow
+  License: HPND
+  https://python-pillow.org/
+
+mutagen
+  License: GPL-2.0-or-later
+  https://github.com/quodlibet/mutagen
+
+PyInstaller
+  License: GPL-2.0-or-later with a special exception for bootloaders
+  https://pyinstaller.org/
+
+FFmpeg (ffmpeg.exe, ffprobe.exe)
+  License: GPL-3.0-or-later (Gyan.dev Windows build)
+  https://ffmpeg.org/  /  https://www.gyan.dev/ffmpeg/builds/
+  Full license: ffmpeg-LICENSE.txt
+  Build notes:   ffmpeg-README.txt
+
+Deno (deno.exe)
+  License: MIT
+  https://deno.com/
+  Full license: deno-LICENSE.txt
+
+Inno Setup (used to build the installer)
+  License: Inno Setup License
+  https://jrsoftware.org/isinfo.php
+
+Source code for the bundled open-source components is available at the links
+above. Nightwave's own source is included with the project folder.
+
+FFmpeg is a trademark of Fabrice Bellard, originator of the FFmpeg project.
+Nightwave is not affiliated with YouTube, Spotify, Apple, FFmpeg, or Deno.
